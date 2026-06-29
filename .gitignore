@@ -1,0 +1,12 @@
+# Virtual Environments and settings
+.venv
+.vscode
+
+# Developer related stuff
+tests
+dev
+**/__pycache__/
+*.py[cod]
+
+# Distribution / Packaging
+*.egg-info/
