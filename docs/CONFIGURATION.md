@@ -1,15 +1,3 @@
-# CONFIGURATION
+# Configuration
 
-This file contains detailed information on game configuration parameters for GoonNet.
-
-## Parameter 1
-
-Description of parameter 1.
-
-## Parameter 2
-
-Description of parameter 2.
-
-## Parameter 3
-
-Description of parameter 3.
+The CLI reads the bundled [version file](../src/packaging_demo/assets/version.json) through the package's [configuration module](../src/packaging_demo/config.py). The greeting needs no user configuration.

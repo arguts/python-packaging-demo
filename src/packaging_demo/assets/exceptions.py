@@ -5,8 +5,8 @@ from tempfile import TemporaryDirectory
 from traceback import format_exception
 from json import dump
 from shutil import make_archive, copy
-from GoonNet.config import GoonNet_version
-from GoonNet.paths import log_path, error_report_path, log_dir
+from packaging_demo.config import APP_VERSION
+from packaging_demo.paths import log_path, error_report_path, log_dir
 
 
 def global_exception_handler(exc_type, exc_value, exc_traceback):
@@ -35,7 +35,7 @@ def global_exception_handler(exc_type, exc_value, exc_traceback):
 
 
 
-    error_report = {'GoonNet version': GoonNetversion,
+    error_report = {'package version': APP_VERSION,
                     'platform': sys.platform,
                     'python version': sys.version,
                     'human notes': input('Could you explain a bit more about the error? What, How or When did the error happen?\nInput: '),

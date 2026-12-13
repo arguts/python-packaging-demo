@@ -1,15 +1,3 @@
-# CUSTOMIZATION
+# Package assets
 
-This file contains detailed information on how to add custom assets and important notes about settings for GoonNet.
-
-## Custom Asset 1
-
-Description of custom asset 1.
-
-## Custom Asset 2
-
-Description of custom asset 2.
-
-## Custom Asset 3
-
-Description of custom asset 3.
+Keep the files used by the demo in [the assets directory](../src/packaging_demo/assets). The package data section in [pyproject.toml](../pyproject.toml) includes these files in the Python distribution. The Windows build uses the same directory in [main.spec](../main.spec).

@@ -3,11 +3,10 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "GoonNet"
+name = "python-packaging-demo"
 version = "0.0.0"
-description = "A short description about your program: GoonNet."
+description = "A Python command-line packaging example with a PyInstaller build for Windows."
 readme = "README.md"
-license = "None"
 dependencies = [
     "platformdirs"
 ]
@@ -20,7 +19,7 @@ package-dir = {"" = "src"}
 where = ["src"]
 
 [tool.setuptools.package-data]
-GoonNet = ["assets/*"]
+packaging_demo = ["assets/*"]
 
 [project.scripts]
-GoonNet = "GoonNet.main:main"
+packaging-demo = "packaging_demo.main:main"

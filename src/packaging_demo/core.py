@@ -1,2 +1,2 @@
-def GoonNet():
+def greet():
     print('Hello, world!')
